@@ -81,7 +81,7 @@ See the full **[Keybinds Reference](Keybinds)** for all available controls.
 
 ---
 
-## Two Ways to Use Smart!
+## Three Ways to Use Smart!
 
 ### Method 1: Modifier Keys + Scroll Wheel
 Hold a modifier key and scroll to adjust values:
