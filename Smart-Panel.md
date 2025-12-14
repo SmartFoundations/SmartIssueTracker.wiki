@@ -73,18 +73,28 @@ When your grid exceeds 100 holograms, the panel displays a safety warning:
 
 ## Workflow Example
 
-### Setting Up a Production Row
+### Setting Up a Production Row with Auto-Connect
 
+**Step 1: Place the Constructors**
 1. Select a Constructor hologram
 2. Press **K** to open Smart! Panel
 3. Set **X = 8** in the SpinBox
 4. Select **Iron Plate** from recipe dropdown
-5. Enable **Belt Auto-Connect**
-6. Click **Apply**
-7. Place your 8 Constructors with auto-connected belts!
+5. Click **Apply**
+6. Place your 8 Constructors
+
+**Step 2: Add Auto-Connected Distributors**
+1. Select a Splitter hologram
+2. Press **K** to open Smart! Panel
+3. Set **X = 8** to match your Constructors
+4. Enable **Belt Auto-Connect** and set tier
+5. Click **Apply**
+6. Place near your Constructors — belts connect automatically!
 
 <!-- TODO: Add GIF of this workflow -->
 > 🎬 **[Placeholder: GIF of panel workflow]**
+
+**Note:** Auto-Connect settings are only available when aiming distributors (splitters/mergers), pipeline junctions, or power poles — not production buildings.
 
 ---
 

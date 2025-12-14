@@ -63,10 +63,13 @@ Real-world examples and workflows to help you get the most out of Smart!.
 **Goal:** 8 Constructors with automatic belt connections
 
 **Steps:**
-1. Place 8 Constructors (scale 8×1, add spacing)
-2. Hold `U` while aiming Constructor, select Iron Plate recipe
-3. Place Splitter near Constructors
-4. Auto-connect creates all belts!
+1. Select Constructor hologram
+2. Hold `U` to enter recipe mode, select **Iron Plate**
+3. Scale to 8×1, add spacing for belts
+4. Place your 8 Constructors
+5. Select a **Splitter** hologram
+6. Scale to 8×1 to match, enable auto-connect
+7. Place near Constructors — belts connect automatically!
 
 **Features used:** [Scaling](Scaling), [Spacing](Spacing), [Recipe Selection](Recipe-Selection), [Auto-Connect](Auto-Connect)
 
