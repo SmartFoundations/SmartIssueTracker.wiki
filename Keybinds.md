@@ -112,7 +112,25 @@ This page contains the complete keybind reference for Smart!. All keybinds can b
 
 | Action | Default Key | Description |
 |--------|-------------|-------------|
-| Toggle Arrows | `NumPad 0` | Show/hide axis direction arrows |
+| Toggle Arrows | `NumPad 1` | Show/hide axis direction arrows |
+| Reset Scaling | `NumPad 7` | Reset all grid counts to 1×1×1 |
+
+---
+
+## NumPad 0: Context-Aware Action
+
+`NumPad 0` performs different actions depending on which mode is active:
+
+| Active Mode | NumPad 0 Action |
+|-------------|-----------------|
+| Spacing (`;` held) | Cycle axis: X → Y → Z |
+| Steps (`I` held) | Toggle axis: X ↔ Y |
+| Stagger (`Y` held) | Cycle axis: X → Y → ZX → ZY |
+| Recipe (`U` held) | Clear recipe selection |
+| Auto-Connect Settings (`U` held on distributor) | Cycle to next setting |
+| No mode active | No action |
+
+This allows you to change settings without opening the Smart! Panel.
 
 ---
 
