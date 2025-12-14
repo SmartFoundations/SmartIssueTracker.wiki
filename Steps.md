@@ -69,6 +69,7 @@ Use `NumPad 0` while holding `I` to switch between axes.
 2. **Use negative values** — Create descending stairs
 3. **Match foundation height** — 1m step = standard foundation height
 4. **Check the HUD** — Step values display in real-time
+5. **Use Smart! Panel** — Press **K** to type exact step values
 
 ---
 

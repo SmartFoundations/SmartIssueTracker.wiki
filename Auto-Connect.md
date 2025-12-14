@@ -127,4 +127,5 @@ The Smart! Panel (**K**) shows contextual Auto-Connect settings based on what yo
 
 - **[Scaling](Scaling)** — Create distributor grids
 - **[Extend](Extend)** — Clone existing manifolds
-- **[Smart! Panel](Smart-Panel)** — Visual auto-connect settings
+- **[Smart! Panel](Smart-Panel)** — In-game auto-connect settings
+- **[Settings](Settings)** — Persistent auto-connect defaults

@@ -28,6 +28,7 @@
 
 ### Interface
 - [Smart! Panel](Smart-Panel)
+- [Settings](Settings)
 
 ---
 

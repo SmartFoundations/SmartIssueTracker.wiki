@@ -86,6 +86,18 @@ See the full **[Keybinds Reference](Keybinds)** for all available controls.
 
 ---
 
+## Mod Settings
+
+For persistent configuration (HUD visibility, auto-connect defaults, control mode):
+
+1. Open **Options** menu
+2. Go to **Mods** tab
+3. Select **Smart! Foundations**
+
+See **[Settings](Settings)** for all available options.
+
+---
+
 ## Three Ways to Use Smart!
 
 ### Method 1: Modifier Keys + Scroll Wheel

@@ -72,6 +72,7 @@ Stagger adds an offset that accumulates across your grid:
 2. **Large values for diagonals** — Match foundation size for 45° angles
 3. **Combine with Steps** — Stagger + Steps = spiral patterns
 4. **Check stability** — Leaning structures may look unstable (but work fine!)
+5. **Use Smart! Panel** — Press **K** to type exact stagger values for all 4 axes
 
 ---
 

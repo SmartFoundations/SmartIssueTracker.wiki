@@ -95,6 +95,7 @@ You now have a curved arc of 12 foundations!
 2. **Use the HUD** — Check "buildings per circle" for planning
 3. **Combine with Y scaling** — Create parallel lanes
 4. **Test small first** — Curves can be tricky to visualize
+5. **Use Smart! Panel** — Press **K** to type exact rotation values
 
 ---
 

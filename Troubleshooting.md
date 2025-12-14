@@ -212,3 +212,6 @@ If you encounter an issue not listed here:
 
 - **[Discord](https://discord.gg/SgXY4CwXYw)** — Fastest response, community support
 - **[GitHub Issues](https://github.com/SmartFoundations/SmartIssueTracker/issues)** — Bug reports and feature requests
+- **[Settings](Settings)** — Mod configuration options
+
+---

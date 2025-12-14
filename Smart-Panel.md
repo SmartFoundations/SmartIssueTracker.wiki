@@ -174,3 +174,4 @@ Changes in the Smart! Panel don't take effect until you apply them:
 - **[Scaling](Scaling)** — Grid building basics
 - **[Auto-Connect](Auto-Connect)** — Automatic connections
 - **[Recipe Selection](Recipe-Selection)** — Recipe cycling
+- **[Settings](Settings)** — Persistent mod settings (Options → Mods)
