@@ -45,22 +45,57 @@ When enabled, Auto-Connect:
 
 ## Configurable Settings
 
+Settings can be adjusted via keybinds (hold `U`) or the **Smart! Panel** (press `K`).
+
 ### For Belt Distributors (Splitters/Mergers)
-- **Enable/Disable** — Turn auto-connect on/off
-- **Distributor → Distributor** — Connect to other distributors
-- **Distributor → Building** — Connect to production buildings
-- **Belt Tier** — Auto (highest unlocked) or Mk.1-6
+- **Enable/Disable** — Turn belt auto-connect on/off
+- **Main Tier** — Belt tier for distributor-to-distributor connections (Auto or Mk.1-6)
+- **To Building Tier** — Belt tier for distributor-to-building connections (Auto or Mk.1-6)
+- **Chain** — Connect distributors to each other in a chain (manifold)
 
 ### For Pipe Junctions
-- **Enable/Disable** — Turn auto-connect on/off
-- **Junction → Junction** — Connect to other junctions
-- **Junction → Building** — Connect to production buildings
-- **Pipe Tier** — Auto or Mk.1/Mk.2
+- **Enable/Disable** — Turn pipe auto-connect on/off
+- **Main Tier** — Pipe tier for junction-to-junction connections (Auto or Mk.1-2)
+- **To Building Tier** — Pipe tier for junction-to-building connections (Auto or Mk.1-2)
+- **Flow Indicator** — Use pipes with flow indicators (only available after unlocking clean pipes)
 
 ### For Power Poles
-- **Enable/Disable** — Turn auto-connect on/off
-- **Connection Range** — How far to search for buildings
-- **Reserved Slots** — Slots to leave open per pole
+- **Enable/Disable** — Turn power auto-connect on/off
+- **Grid Axis** — Which axes to connect along (Auto, X only, Y only, X+Y)
+- **Reserved** — Number of connection slots to leave open per pole
+
+---
+
+## Smart! Panel Integration
+
+The Smart! Panel (**K**) shows contextual Auto-Connect settings based on what you're aiming:
+
+| Hologram Type | Panel Shows |
+|---------------|-------------|
+| **Splitter/Merger** | Belt Auto-Connect settings |
+| **Pipeline Junction** | Pipe Auto-Connect settings |
+| **Power Pole** | Power Auto-Connect settings |
+| **Other buildings** | No auto-connect section |
+
+### Belt Settings in Panel
+- **Enabled** checkbox
+- **Main Tier** dropdown (Auto, Mk.1-6)
+- **To Building Tier** dropdown (Auto, Mk.1-6)
+- **Chain** checkbox
+
+### Pipe Settings in Panel
+- **Enabled** checkbox
+- **Main Tier** dropdown (Auto, Mk.1-2)
+- **To Building Tier** dropdown (Auto, Mk.1-2)
+- **Flow Indicator** checkbox (only if clean pipes unlocked)
+
+### Power Settings in Panel
+- **Enabled** checkbox
+- **Grid Axis** dropdown (Auto, X only, Y only, X+Y)
+- **Reserved** dropdown (0-4 slots)
+
+<!-- TODO: Add screenshot of auto-connect in Smart! Panel -->
+> 📸 **[Placeholder: Smart! Panel showing belt auto-connect settings]**
 
 ---
 
@@ -76,15 +111,6 @@ When enabled, Auto-Connect:
 
 <!-- TODO: Add GIF showing auto-connect workflow -->
 > 🎬 **[Placeholder: GIF of auto-connecting to Constructors]**
-
----
-
-## Smart! Panel Integration
-
-Open the Smart! Panel (**K**) while aiming a distributor/junction/pole to see all Auto-Connect settings visually.
-
-<!-- TODO: Add screenshot of auto-connect in Smart! Panel -->
-> 📸 **[Placeholder: Smart! Panel showing auto-connect settings]**
 
 ---
 
