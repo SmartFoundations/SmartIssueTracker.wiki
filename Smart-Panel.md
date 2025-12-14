@@ -24,9 +24,9 @@ The **Smart! Panel** is a visual settings interface that lets you configure all 
 <!-- TODO: Add screenshot of grid section -->
 > 📸 **[Placeholder: Grid controls section]**
 
-- **X, Y, Z SpinBoxes** — Enter exact grid counts
+- **X, Y, Z SpinBoxes** — Enter exact grid counts (slider up to 100, type for higher)
 - **+/- Direction Toggles** — Control expansion direction per axis
-- **Real-time preview** — See changes before applying
+- **Grid Warning** — Yellow (100+) or Red (500+) warning for large grids
 
 ### Recipe Selection
 
@@ -52,8 +52,22 @@ Available when aiming distributor, junction, or power pole holograms:
 
 When your grid exceeds 100 holograms, the panel displays a safety warning:
 - **Yellow warning** — 100-500 items
-- **Red warning** — 500+ items
+- **Red warning** — 500+ items (Apply Immediately auto-disabled)
 - Helps prevent accidental massive builds
+
+---
+
+## Applying Changes
+
+Changes in the Smart! Panel don't take effect until you apply them:
+
+| Method | Behavior |
+|--------|----------|
+| **Apply Button** | Click to apply all current settings |
+| **Enter Key** | Press Enter in any SpinBox to apply immediately |
+| **Apply Immediately** | Checkbox — when enabled, changes apply as you adjust |
+
+**Note:** "Apply Immediately" is automatically disabled for large grids (500+) to prevent performance issues.
 
 ---
 
@@ -62,7 +76,7 @@ When your grid exceeds 100 holograms, the panel displays a safety warning:
 ### For New Users
 - **No memorization** — See all options visually
 - **Discoverable** — Learn what Smart! can do
-- **Safe** — Preview before committing
+- **Batch changes** — Set multiple values, then apply once
 
 ### For Experienced Users
 - **Precise input** — Type exact numbers
@@ -100,8 +114,10 @@ When your grid exceeds 100 holograms, the panel displays a safety warning:
 
 ## Tips
 
-- **Panel stays open** — Adjust settings while moving
-- **Escape to cancel** — Reverts uncommitted changes
+- **Drag to move** — Right-click and drag to reposition the panel
+- **Escape to cancel** — Reverts uncommitted changes and closes
+- **Enter to apply** — Press Enter in any field to apply immediately
+- **Apply Immediately** — Enable checkbox for real-time updates as you adjust
 - **Works with all features** — Scaling, spacing, steps, stagger, rotation
 - **Combine with keybinds** — Use panel for setup, keybinds for quick tweaks
 
