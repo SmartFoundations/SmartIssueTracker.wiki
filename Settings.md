@@ -107,7 +107,8 @@ Each power pole tier has a maximum connection limit:
 | Mk.1 Power Pole | 4 |
 | Mk.2 Power Pole | 7 |
 | Mk.3 Power Pole | 10 |
-| Wall Power Pole | 4 |
+
+**Note:** Wall Power Poles are not yet supported by Power Auto-Connect.
 
 ---
 
