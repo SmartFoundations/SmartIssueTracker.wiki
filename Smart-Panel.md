@@ -19,41 +19,86 @@ The **Smart! Panel** is a visual settings interface that lets you configure all 
 
 ## Panel Sections
 
-### Grid Controls
+The Smart! Panel shows **all core settings** plus **contextual sections** based on what you're aiming.
 
-<!-- TODO: Add screenshot of grid section -->
-> 📸 **[Placeholder: Grid controls section]**
+### Always Visible
 
+#### Apply Immediately
+- **Checkbox** at top — Enable for real-time updates as you adjust values
+
+#### Grid Controls
 - **X, Y, Z SpinBoxes** — Enter exact grid counts (slider up to 100, type for higher)
 - **+/- Direction Toggles** — Control expansion direction per axis
+- **Grid Total** — Shows total count (e.g., "24 items")
 - **Grid Warning** — Yellow (100+) or Red (500+) warning for large grids
 
-### Recipe Selection
+#### Spacing Controls
+- **X, Y, Z SpinBoxes** — Gap between items in meters (e.g., 2.0m)
+
+#### Steps Controls
+- **X SpinBox** — Vertical rise per column (meters)
+- **Y SpinBox** — Vertical rise per row (meters)
+
+#### Stagger Controls
+- **X SpinBox** — Sideways offset per row (meters)
+- **Y SpinBox** — Forward offset per row (meters)
+- **ZX SpinBox** — Lean forward per column (meters)
+- **ZY SpinBox** — Lean sideways per row (meters)
+
+#### Rotation Controls
+- **Z SpinBox** — Degrees of rotation per item (-180° to +180°)
+
+<!-- TODO: Add screenshot of grid section -->
+> 📸 **[Placeholder: Grid and transform controls]**
+
+---
+
+### Contextual: Recipe Selection
+
+**Appears when:** Aiming a production building hologram (Constructor, Assembler, etc.)
+
+- **Recipe Icon** — Shows selected recipe's product
+- **Recipe Dropdown** — All compatible recipes with input/output rates
+- **Clear Button** — Remove recipe selection
+- **Recipe Details** — Per-minute rates and grid totals
 
 <!-- TODO: Add screenshot of recipe dropdown -->
-> 📸 **[Placeholder: Recipe selection dropdown]**
+> 📸 **[Placeholder: Recipe selection section]**
 
-Available when aiming a production building hologram:
-- **Dropdown menu** — All compatible recipes
-- **Recipe icons** — Visual identification
-- **Per-minute rates** — Input/output quantities
+---
 
-### Auto-Connect Settings
+### Contextual: Belt Auto-Connect
+
+**Appears when:** Aiming a Splitter or Merger hologram
+
+- **Enabled** checkbox — Turn belt auto-connect on/off
+- **Main Tier** dropdown — Belt tier for distributor chains (Auto, Mk.1-6)
+- **To Building Tier** dropdown — Belt tier for building connections (Auto, Mk.1-6)
+- **Chain** checkbox — Connect distributors to each other
+
+---
+
+### Contextual: Pipe Auto-Connect
+
+**Appears when:** Aiming a Pipeline Junction hologram
+
+- **Enabled** checkbox — Turn pipe auto-connect on/off
+- **Main Tier** dropdown — Pipe tier for junction chains (Auto, Mk.1-2)
+- **To Building Tier** dropdown — Pipe tier for building connections (Auto, Mk.1-2)
+- **Flow Indicator** checkbox — Use pipes with flow indicators (only if clean pipes unlocked)
+
+---
+
+### Contextual: Power Auto-Connect
+
+**Appears when:** Aiming a Power Pole hologram
+
+- **Enabled** checkbox — Turn power auto-connect on/off
+- **Grid Axis** dropdown — Which axes to connect along (Auto, X only, Y only, X+Y)
+- **Reserved** dropdown — Connection slots to leave open (0-4)
 
 <!-- TODO: Add screenshot of auto-connect section -->
 > 📸 **[Placeholder: Auto-connect settings section]**
-
-Available when aiming distributor, junction, or power pole holograms:
-- **Enable/Disable toggles** — Control auto-connect behavior
-- **Tier selection** — Choose belt/pipe tier (Auto or Mk.1-6)
-- **Connection options** — Distributor-to-building, distributor-to-distributor
-
-### Large Grid Warnings
-
-When your grid exceeds 100 holograms, the panel displays a safety warning:
-- **Yellow warning** — 100-500 items
-- **Red warning** — 500+ items (Apply Immediately auto-disabled)
-- Helps prevent accidental massive builds
 
 ---
 
