@@ -54,17 +54,22 @@ Click to place all 16 foundations at once. Smart! handles the rest.
 
 ## Understanding the HUD
 
-When Smart! is active, you'll see a HUD display showing your current settings:
+When Smart! is active, you'll see a styled HUD panel showing your current settings:
 
 <!-- TODO: Add annotated HUD screenshot -->
 > 📸 **[Placeholder: Annotated HUD screenshot]**
 
-**Key HUD Elements:**
-- **Grid Count** — Current X × Y × Z dimensions
-- **Spacing** — Gap between items (per axis)
-- **Steps** — Vertical rise per item
-- **Stagger** — Diagonal offset values
-- **Mode Indicators** — Which modifier is active
+**HUD Elements:**
+- **Header** — "SMART!" in orange
+- **Grid** — `Grid: 4x4x1 (16)` with color-coded axes (X=Red, Y=Green, Z=Blue)
+- **Recipe** — Icon + name + input/output rates (when selected)
+- **Settings** — Auto-connect settings (when adjusting distributors)
+- **Spacing** — `Spacing [X]: 2.0m` (per axis)
+- **Steps** — `Steps [X]: 1.0m columns` (vertical rise)
+- **Stagger** — `Stagger [Y]: 0.5m forward` (diagonal offset)
+- **Rotation** — `Rotation [Z]: 15.0° (R=12.5m, 24/circle)` (angle, radius, buildings per circle)
+
+**Active Mode Indicator:** When holding a modifier key, the active setting shows an asterisk (*) and highlights in yellow.
 
 ---
 

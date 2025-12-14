@@ -35,10 +35,18 @@ Rotation adds an angular offset that accumulates across your X axis:
 
 ## HUD Display
 
-When rotation is active, the HUD shows:
-- **Rotation angle** — Degrees per item
-- **Calculated radius** — Approximate curve radius
-- **Buildings per circle** — How many items to complete 360°
+When rotation is active, the HUD shows detailed information:
+
+```
+Rotation [Z]*: 15.0° (R=12.5m, 24/circle)
+```
+
+- **Rotation [Z]** — The rotation axis (currently Z only)
+- **15.0°** — Degrees of rotation per item
+- **R=12.5m** — Calculated radius of the curve
+- **24/circle** — How many items to complete a full 360° circle
+
+The asterisk (*) and yellow highlight indicate the mode is active.
 
 ---
 
