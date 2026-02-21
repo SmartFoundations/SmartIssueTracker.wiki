@@ -23,6 +23,7 @@
 - [Recipe Selection](Recipe-Selection)
 - [Auto-Connect](Auto-Connect)
 - [Extend](Extend)
+- [Smart Upgrade](Smart-Upgrade)
 
 ---
 
@@ -33,9 +34,15 @@
 ---
 
 ### Resources
+- [Supported Buildings](Supported-Buildings)
 - [Use Cases](Use-Cases)
 - [Tips & Tricks](Tips-and-Tricks)
 - [Troubleshooting](Troubleshooting)
+
+---
+
+### Companion Mods
+- [Smart! Camera](https://ficsit.app/mod/SmartCamera)
 
 ---
 

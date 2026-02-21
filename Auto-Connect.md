@@ -3,7 +3,7 @@
 <!-- TODO: Add hero image showing auto-connected belts -->
 > 📸 **[Placeholder: Splitters with auto-connected belts to buildings]**
 
-**Auto-Connect** automatically creates belt, pipe, and power connections when you place distributors, junctions, or power poles near compatible buildings.
+**Auto-Connect** automatically creates belt, pipe, and power connections when you place distributors, junctions, power poles, or stackable support poles near compatible buildings.
 
 ---
 
@@ -17,7 +17,7 @@ When enabled, Auto-Connect:
 
 ---
 
-## Three Types of Auto-Connect
+## Five Types of Auto-Connect
 
 ### Belt Auto-Connect (v23.0.0)
 - **Splitters/Mergers** → **Production Buildings**
@@ -30,6 +30,14 @@ When enabled, Auto-Connect:
 ### Power Auto-Connect (v23.2.0)
 - **Power Poles** → **Buildings**
 - **Power Poles** → **Other Power Poles** (grids)
+
+### Stackable Conveyor Pole Auto-Connect (v24.1.0)
+- **Stackable Conveyor Poles** → **Other Stackable Conveyor Poles** (long-distance belt runs)
+- Defaults to 55m spacing for maximum belt length
+
+### Stackable Pipeline Support Auto-Connect (v24.1.0)
+- **Stackable Pipeline Supports** → **Other Stackable Pipeline Supports** (long-distance pipe runs)
+- Defaults to 55m spacing for maximum pipe length
 
 ---
 

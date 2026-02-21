@@ -30,15 +30,20 @@ New to Smart!? Start here:
 - **[Recipe Selection](Recipe-Selection)** — Pre-select recipes for production buildings
 - **[Auto-Connect](Auto-Connect)** — Automatic belt, pipe, and power connections
 - **[Extend](Extend)** — Duplicate entire manifolds with one click
+- **[Smart Upgrade](Smart-Upgrade)** — Batch upgrade belts, pipes, and power infrastructure
 
 ### Interface
 - **[Smart! Panel](Smart-Panel)** — Visual settings without memorizing keys
 - **[Keybinds](Keybinds)** — Complete keyboard reference
 
+### Companion Mods
+- **[Smart! Camera](https://ficsit.app/mod/SmartCamera)** — Picture-in-Picture viewport (separate mod)
+
 ---
 
 ## 💡 Learn More
 
+- **[Supported Buildings](Supported-Buildings)** — Complete list of what works with Smart!
 - **[Use Cases](Use-Cases)** — Real-world examples and workflows
 - **[Tips & Tricks](Tips-and-Tricks)** — Best practices from experienced users
 - **[Troubleshooting](Troubleshooting)** — Common issues and solutions
@@ -54,4 +59,4 @@ New to Smart!? Start here:
 
 ---
 
-*Smart! v24.0.0 — Scaling + Auto-Connect + Extend*
+*Smart! v26.0.0 — Scaling + Auto-Connect + Extend + Smart Upgrade*
